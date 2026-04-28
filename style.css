@@ -11,3 +11,16 @@ p{
     color: #000;
     font-style: italic;
 }
+
+h2{
+    background-color: burlywood;
+    color: darkorchid;
+    text-align: center;
+    font-weight: bold;
+}
+
+p{
+    background-color: burlywood;
+    color: darkorchid;
+    font-style: italic;
+}
